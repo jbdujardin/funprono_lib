@@ -35,7 +35,7 @@ _FpLeague _$FpLeagueFromJson(Map<String, dynamic> json) => _FpLeague(
       : DateTime.parse(json['fixturesUpdatedAt'] as String),
   currentSeason: json['currentSeason'] as String?,
   id: json[r'$id'] as String?,
-  sequence: (json[r'$sequence'] as num?)?.toInt(),
+  sequence: json[r'$sequence'] as String?,
   createdAt: json[r'$createdAt'] == null
       ? null
       : DateTime.parse(json[r'$createdAt'] as String),

@@ -16,7 +16,7 @@ abstract class FpBet with _$FpBet {
     String? fixtureRound,
     int? fixtureTimestamp,
     @JsonKey(name: "\$id") String? id,
-    @JsonKey(name: '\$sequence') int? sequence,
+    @JsonKey(name: '\$sequence') String? sequence,
     @JsonKey(name: '\$createdAt') DateTime? createdAt,
     @JsonKey(name: '\$updatedAt') DateTime? updatedAt,
     @JsonKey(name: '\$permissions') List<String>? permissions,
