@@ -1,3 +1,20 @@
+## 7.4.1
+
+- **FIX**: `$sequence` AppWrite tolérant au type (EIR-63). AppWrite 1.9.x
+  (migration EIR-60) renvoie l'attribut système `$sequence` sous forme de
+  chaîne dans les réponses TablesDB, ce qui faisait planter
+  `FpLeague.fromJson` (et tous les modèles) avec
+  `type 'String' is not a subtype of type 'num?' in type cast` — crash de la
+  fonction cloud `get_league`. Nouveau helper partagé `appwriteIntFromJson`
+  branché via `@JsonKey(fromJson:)` sur le champ `$sequence` de `FpLeague`,
+  `FpFixture`, `FpBet`, `FpStanding` et `FpMessage` : accepte `num`, chaîne
+  numérique ou `null`.
+
+## 7.4.0
+
+- **CHORE**: Montée Dart 3.12 / FVM 3.44.8 pour la compatibilité AppWrite
+  1.9.6 (EIR-60).
+
 ## 7.3.0
 
 - **FEAT**: Infra partagée des fonctions cloud (EIR-9, B4).

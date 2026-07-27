@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$FpStanding {
 
- int? get rank; int? get teamId; String? get teamName; String? get teamLogo; int? get points; int? get goalsDiff; String? get description; String? get group; int? get allPlayed; int? get allWin; int? get allDraw; int? get allLose; int? get allGoalsFor; int? get allGoalsAgainst; String? get form; DateTime? get update;@JsonKey(name: '\$id') String? get dbId;@JsonKey(name: '\$sequence') int? get sequence;@JsonKey(name: '\$createdAt') DateTime? get createdAt;@JsonKey(name: '\$updatedAt') DateTime? get updatedAt;@JsonKey(name: '\$permissions') List<String>? get permissions;@JsonKey(name: '\$collectionId') String? get collectionId;@JsonKey(name: '\$databaseId') String? get databaseId;
+ int? get rank; int? get teamId; String? get teamName; String? get teamLogo; int? get points; int? get goalsDiff; String? get description; String? get group; int? get allPlayed; int? get allWin; int? get allDraw; int? get allLose; int? get allGoalsFor; int? get allGoalsAgainst; String? get form; DateTime? get update;@JsonKey(name: '\$id') String? get dbId;@JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) int? get sequence;@JsonKey(name: '\$createdAt') DateTime? get createdAt;@JsonKey(name: '\$updatedAt') DateTime? get updatedAt;@JsonKey(name: '\$permissions') List<String>? get permissions;@JsonKey(name: '\$collectionId') String? get collectionId;@JsonKey(name: '\$databaseId') String? get databaseId;
 /// Create a copy of FpStanding
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -48,7 +48,7 @@ abstract mixin class $FpStandingCopyWith<$Res>  {
   factory $FpStandingCopyWith(FpStanding value, $Res Function(FpStanding) _then) = _$FpStandingCopyWithImpl;
 @useResult
 $Res call({
- int? rank, int? teamId, String? teamName, String? teamLogo, int? points, int? goalsDiff, String? description, String? group, int? allPlayed, int? allWin, int? allDraw, int? allLose, int? allGoalsFor, int? allGoalsAgainst, String? form, DateTime? update,@JsonKey(name: '\$id') String? dbId,@JsonKey(name: '\$sequence') int? sequence,@JsonKey(name: '\$createdAt') DateTime? createdAt,@JsonKey(name: '\$updatedAt') DateTime? updatedAt,@JsonKey(name: '\$permissions') List<String>? permissions,@JsonKey(name: '\$collectionId') String? collectionId,@JsonKey(name: '\$databaseId') String? databaseId
+ int? rank, int? teamId, String? teamName, String? teamLogo, int? points, int? goalsDiff, String? description, String? group, int? allPlayed, int? allWin, int? allDraw, int? allLose, int? allGoalsFor, int? allGoalsAgainst, String? form, DateTime? update,@JsonKey(name: '\$id') String? dbId,@JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) int? sequence,@JsonKey(name: '\$createdAt') DateTime? createdAt,@JsonKey(name: '\$updatedAt') DateTime? updatedAt,@JsonKey(name: '\$permissions') List<String>? permissions,@JsonKey(name: '\$collectionId') String? collectionId,@JsonKey(name: '\$databaseId') String? databaseId
 });
 
 
@@ -175,7 +175,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int? rank,  int? teamId,  String? teamName,  String? teamLogo,  int? points,  int? goalsDiff,  String? description,  String? group,  int? allPlayed,  int? allWin,  int? allDraw,  int? allLose,  int? allGoalsFor,  int? allGoalsAgainst,  String? form,  DateTime? update, @JsonKey(name: '\$id')  String? dbId, @JsonKey(name: '\$sequence')  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int? rank,  int? teamId,  String? teamName,  String? teamLogo,  int? points,  int? goalsDiff,  String? description,  String? group,  int? allPlayed,  int? allWin,  int? allDraw,  int? allLose,  int? allGoalsFor,  int? allGoalsAgainst,  String? form,  DateTime? update, @JsonKey(name: '\$id')  String? dbId, @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson)  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _FpStanding() when $default != null:
 return $default(_that.rank,_that.teamId,_that.teamName,_that.teamLogo,_that.points,_that.goalsDiff,_that.description,_that.group,_that.allPlayed,_that.allWin,_that.allDraw,_that.allLose,_that.allGoalsFor,_that.allGoalsAgainst,_that.form,_that.update,_that.dbId,_that.sequence,_that.createdAt,_that.updatedAt,_that.permissions,_that.collectionId,_that.databaseId);case _:
@@ -196,7 +196,7 @@ return $default(_that.rank,_that.teamId,_that.teamName,_that.teamLogo,_that.poin
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int? rank,  int? teamId,  String? teamName,  String? teamLogo,  int? points,  int? goalsDiff,  String? description,  String? group,  int? allPlayed,  int? allWin,  int? allDraw,  int? allLose,  int? allGoalsFor,  int? allGoalsAgainst,  String? form,  DateTime? update, @JsonKey(name: '\$id')  String? dbId, @JsonKey(name: '\$sequence')  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int? rank,  int? teamId,  String? teamName,  String? teamLogo,  int? points,  int? goalsDiff,  String? description,  String? group,  int? allPlayed,  int? allWin,  int? allDraw,  int? allLose,  int? allGoalsFor,  int? allGoalsAgainst,  String? form,  DateTime? update, @JsonKey(name: '\$id')  String? dbId, @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson)  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)  $default,) {final _that = this;
 switch (_that) {
 case _FpStanding():
 return $default(_that.rank,_that.teamId,_that.teamName,_that.teamLogo,_that.points,_that.goalsDiff,_that.description,_that.group,_that.allPlayed,_that.allWin,_that.allDraw,_that.allLose,_that.allGoalsFor,_that.allGoalsAgainst,_that.form,_that.update,_that.dbId,_that.sequence,_that.createdAt,_that.updatedAt,_that.permissions,_that.collectionId,_that.databaseId);case _:
@@ -216,7 +216,7 @@ return $default(_that.rank,_that.teamId,_that.teamName,_that.teamLogo,_that.poin
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int? rank,  int? teamId,  String? teamName,  String? teamLogo,  int? points,  int? goalsDiff,  String? description,  String? group,  int? allPlayed,  int? allWin,  int? allDraw,  int? allLose,  int? allGoalsFor,  int? allGoalsAgainst,  String? form,  DateTime? update, @JsonKey(name: '\$id')  String? dbId, @JsonKey(name: '\$sequence')  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int? rank,  int? teamId,  String? teamName,  String? teamLogo,  int? points,  int? goalsDiff,  String? description,  String? group,  int? allPlayed,  int? allWin,  int? allDraw,  int? allLose,  int? allGoalsFor,  int? allGoalsAgainst,  String? form,  DateTime? update, @JsonKey(name: '\$id')  String? dbId, @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson)  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)?  $default,) {final _that = this;
 switch (_that) {
 case _FpStanding() when $default != null:
 return $default(_that.rank,_that.teamId,_that.teamName,_that.teamLogo,_that.points,_that.goalsDiff,_that.description,_that.group,_that.allPlayed,_that.allWin,_that.allDraw,_that.allLose,_that.allGoalsFor,_that.allGoalsAgainst,_that.form,_that.update,_that.dbId,_that.sequence,_that.createdAt,_that.updatedAt,_that.permissions,_that.collectionId,_that.databaseId);case _:
@@ -231,7 +231,7 @@ return $default(_that.rank,_that.teamId,_that.teamName,_that.teamLogo,_that.poin
 @JsonSerializable()
 
 class _FpStanding implements FpStanding {
-   _FpStanding({this.rank, this.teamId, this.teamName, this.teamLogo, this.points, this.goalsDiff, this.description, this.group, this.allPlayed, this.allWin, this.allDraw, this.allLose, this.allGoalsFor, this.allGoalsAgainst, this.form, this.update, @JsonKey(name: '\$id') this.dbId, @JsonKey(name: '\$sequence') this.sequence, @JsonKey(name: '\$createdAt') this.createdAt, @JsonKey(name: '\$updatedAt') this.updatedAt, @JsonKey(name: '\$permissions') final  List<String>? permissions, @JsonKey(name: '\$collectionId') this.collectionId, @JsonKey(name: '\$databaseId') this.databaseId}): _permissions = permissions;
+   _FpStanding({this.rank, this.teamId, this.teamName, this.teamLogo, this.points, this.goalsDiff, this.description, this.group, this.allPlayed, this.allWin, this.allDraw, this.allLose, this.allGoalsFor, this.allGoalsAgainst, this.form, this.update, @JsonKey(name: '\$id') this.dbId, @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) this.sequence, @JsonKey(name: '\$createdAt') this.createdAt, @JsonKey(name: '\$updatedAt') this.updatedAt, @JsonKey(name: '\$permissions') final  List<String>? permissions, @JsonKey(name: '\$collectionId') this.collectionId, @JsonKey(name: '\$databaseId') this.databaseId}): _permissions = permissions;
   factory _FpStanding.fromJson(Map<String, dynamic> json) => _$FpStandingFromJson(json);
 
 @override final  int? rank;
@@ -251,7 +251,7 @@ class _FpStanding implements FpStanding {
 @override final  String? form;
 @override final  DateTime? update;
 @override@JsonKey(name: '\$id') final  String? dbId;
-@override@JsonKey(name: '\$sequence') final  int? sequence;
+@override@JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) final  int? sequence;
 @override@JsonKey(name: '\$createdAt') final  DateTime? createdAt;
 @override@JsonKey(name: '\$updatedAt') final  DateTime? updatedAt;
  final  List<String>? _permissions;
@@ -299,7 +299,7 @@ abstract mixin class _$FpStandingCopyWith<$Res> implements $FpStandingCopyWith<$
   factory _$FpStandingCopyWith(_FpStanding value, $Res Function(_FpStanding) _then) = __$FpStandingCopyWithImpl;
 @override @useResult
 $Res call({
- int? rank, int? teamId, String? teamName, String? teamLogo, int? points, int? goalsDiff, String? description, String? group, int? allPlayed, int? allWin, int? allDraw, int? allLose, int? allGoalsFor, int? allGoalsAgainst, String? form, DateTime? update,@JsonKey(name: '\$id') String? dbId,@JsonKey(name: '\$sequence') int? sequence,@JsonKey(name: '\$createdAt') DateTime? createdAt,@JsonKey(name: '\$updatedAt') DateTime? updatedAt,@JsonKey(name: '\$permissions') List<String>? permissions,@JsonKey(name: '\$collectionId') String? collectionId,@JsonKey(name: '\$databaseId') String? databaseId
+ int? rank, int? teamId, String? teamName, String? teamLogo, int? points, int? goalsDiff, String? description, String? group, int? allPlayed, int? allWin, int? allDraw, int? allLose, int? allGoalsFor, int? allGoalsAgainst, String? form, DateTime? update,@JsonKey(name: '\$id') String? dbId,@JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) int? sequence,@JsonKey(name: '\$createdAt') DateTime? createdAt,@JsonKey(name: '\$updatedAt') DateTime? updatedAt,@JsonKey(name: '\$permissions') List<String>? permissions,@JsonKey(name: '\$collectionId') String? collectionId,@JsonKey(name: '\$databaseId') String? databaseId
 });
 
 

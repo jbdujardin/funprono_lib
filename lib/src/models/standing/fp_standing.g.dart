@@ -26,7 +26,7 @@ _FpStanding _$FpStandingFromJson(Map<String, dynamic> json) => _FpStanding(
       ? null
       : DateTime.parse(json['update'] as String),
   dbId: json[r'$id'] as String?,
-  sequence: (json[r'$sequence'] as num?)?.toInt(),
+  sequence: appwriteIntFromJson(json[r'$sequence']),
   createdAt: json[r'$createdAt'] == null
       ? null
       : DateTime.parse(json[r'$createdAt'] as String),

@@ -2,6 +2,8 @@
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import '../appwrite_json.dart';
+
 part 'fp_message.freezed.dart';
 part 'fp_message.g.dart';
 
@@ -13,7 +15,7 @@ abstract class FpMessage with _$FpMessage {
     String? text,
     List<String>? readBy,
     @JsonKey(name: '\$id') String? id,
-    @JsonKey(name: '\$sequence') int? sequence,
+    @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) int? sequence,
     @JsonKey(name: '\$createdAt') DateTime? createdAt,
     @JsonKey(name: '\$updatedAt') DateTime? updatedAt,
     @JsonKey(name: '\$permissions') List<String>? permissions,

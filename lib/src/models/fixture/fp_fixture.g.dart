@@ -47,7 +47,7 @@ _FpFixture _$FpFixtureFromJson(Map<String, dynamic> json) => _FpFixture(
       ? null
       : DateTime.parse(json['jsonUpdatedAt'] as String),
   id: json[r'$id'] as String?,
-  sequence: (json[r'$sequence'] as num?)?.toInt(),
+  sequence: appwriteIntFromJson(json[r'$sequence']),
   createdAt: json[r'$createdAt'] == null
       ? null
       : DateTime.parse(json[r'$createdAt'] as String),

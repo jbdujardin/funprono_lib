@@ -2,6 +2,8 @@
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import '../appwrite_json.dart';
+
 part 'fp_bet.freezed.dart';
 part 'fp_bet.g.dart';
 
@@ -16,7 +18,7 @@ abstract class FpBet with _$FpBet {
     String? fixtureRound,
     int? fixtureTimestamp,
     @JsonKey(name: "\$id") String? id,
-    @JsonKey(name: '\$sequence') int? sequence,
+    @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) int? sequence,
     @JsonKey(name: '\$createdAt') DateTime? createdAt,
     @JsonKey(name: '\$updatedAt') DateTime? updatedAt,
     @JsonKey(name: '\$permissions') List<String>? permissions,

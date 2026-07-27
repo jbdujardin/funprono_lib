@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$FpBet {
 
- int? get leagueId; String? get userId; String? get fixtureId; int? get homeBet; int? get awayBet; String? get fixtureRound; int? get fixtureTimestamp;@JsonKey(name: "\$id") String? get id;@JsonKey(name: '\$sequence') int? get sequence;@JsonKey(name: '\$createdAt') DateTime? get createdAt;@JsonKey(name: '\$updatedAt') DateTime? get updatedAt;@JsonKey(name: '\$permissions') List<String>? get permissions;@JsonKey(name: '\$collectionId') String? get collectionId;@JsonKey(name: '\$databaseId') String? get databaseId;
+ int? get leagueId; String? get userId; String? get fixtureId; int? get homeBet; int? get awayBet; String? get fixtureRound; int? get fixtureTimestamp;@JsonKey(name: "\$id") String? get id;@JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) int? get sequence;@JsonKey(name: '\$createdAt') DateTime? get createdAt;@JsonKey(name: '\$updatedAt') DateTime? get updatedAt;@JsonKey(name: '\$permissions') List<String>? get permissions;@JsonKey(name: '\$collectionId') String? get collectionId;@JsonKey(name: '\$databaseId') String? get databaseId;
 /// Create a copy of FpBet
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -48,7 +48,7 @@ abstract mixin class $FpBetCopyWith<$Res>  {
   factory $FpBetCopyWith(FpBet value, $Res Function(FpBet) _then) = _$FpBetCopyWithImpl;
 @useResult
 $Res call({
- int? leagueId, String? userId, String? fixtureId, int? homeBet, int? awayBet, String? fixtureRound, int? fixtureTimestamp,@JsonKey(name: "\$id") String? id,@JsonKey(name: '\$sequence') int? sequence,@JsonKey(name: '\$createdAt') DateTime? createdAt,@JsonKey(name: '\$updatedAt') DateTime? updatedAt,@JsonKey(name: '\$permissions') List<String>? permissions,@JsonKey(name: '\$collectionId') String? collectionId,@JsonKey(name: '\$databaseId') String? databaseId
+ int? leagueId, String? userId, String? fixtureId, int? homeBet, int? awayBet, String? fixtureRound, int? fixtureTimestamp,@JsonKey(name: "\$id") String? id,@JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) int? sequence,@JsonKey(name: '\$createdAt') DateTime? createdAt,@JsonKey(name: '\$updatedAt') DateTime? updatedAt,@JsonKey(name: '\$permissions') List<String>? permissions,@JsonKey(name: '\$collectionId') String? collectionId,@JsonKey(name: '\$databaseId') String? databaseId
 });
 
 
@@ -166,7 +166,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int? leagueId,  String? userId,  String? fixtureId,  int? homeBet,  int? awayBet,  String? fixtureRound,  int? fixtureTimestamp, @JsonKey(name: "\$id")  String? id, @JsonKey(name: '\$sequence')  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int? leagueId,  String? userId,  String? fixtureId,  int? homeBet,  int? awayBet,  String? fixtureRound,  int? fixtureTimestamp, @JsonKey(name: "\$id")  String? id, @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson)  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _FpBet() when $default != null:
 return $default(_that.leagueId,_that.userId,_that.fixtureId,_that.homeBet,_that.awayBet,_that.fixtureRound,_that.fixtureTimestamp,_that.id,_that.sequence,_that.createdAt,_that.updatedAt,_that.permissions,_that.collectionId,_that.databaseId);case _:
@@ -187,7 +187,7 @@ return $default(_that.leagueId,_that.userId,_that.fixtureId,_that.homeBet,_that.
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int? leagueId,  String? userId,  String? fixtureId,  int? homeBet,  int? awayBet,  String? fixtureRound,  int? fixtureTimestamp, @JsonKey(name: "\$id")  String? id, @JsonKey(name: '\$sequence')  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int? leagueId,  String? userId,  String? fixtureId,  int? homeBet,  int? awayBet,  String? fixtureRound,  int? fixtureTimestamp, @JsonKey(name: "\$id")  String? id, @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson)  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)  $default,) {final _that = this;
 switch (_that) {
 case _FpBet():
 return $default(_that.leagueId,_that.userId,_that.fixtureId,_that.homeBet,_that.awayBet,_that.fixtureRound,_that.fixtureTimestamp,_that.id,_that.sequence,_that.createdAt,_that.updatedAt,_that.permissions,_that.collectionId,_that.databaseId);case _:
@@ -207,7 +207,7 @@ return $default(_that.leagueId,_that.userId,_that.fixtureId,_that.homeBet,_that.
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int? leagueId,  String? userId,  String? fixtureId,  int? homeBet,  int? awayBet,  String? fixtureRound,  int? fixtureTimestamp, @JsonKey(name: "\$id")  String? id, @JsonKey(name: '\$sequence')  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int? leagueId,  String? userId,  String? fixtureId,  int? homeBet,  int? awayBet,  String? fixtureRound,  int? fixtureTimestamp, @JsonKey(name: "\$id")  String? id, @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson)  int? sequence, @JsonKey(name: '\$createdAt')  DateTime? createdAt, @JsonKey(name: '\$updatedAt')  DateTime? updatedAt, @JsonKey(name: '\$permissions')  List<String>? permissions, @JsonKey(name: '\$collectionId')  String? collectionId, @JsonKey(name: '\$databaseId')  String? databaseId)?  $default,) {final _that = this;
 switch (_that) {
 case _FpBet() when $default != null:
 return $default(_that.leagueId,_that.userId,_that.fixtureId,_that.homeBet,_that.awayBet,_that.fixtureRound,_that.fixtureTimestamp,_that.id,_that.sequence,_that.createdAt,_that.updatedAt,_that.permissions,_that.collectionId,_that.databaseId);case _:
@@ -222,7 +222,7 @@ return $default(_that.leagueId,_that.userId,_that.fixtureId,_that.homeBet,_that.
 @JsonSerializable()
 
 class _FpBet implements FpBet {
-  const _FpBet({this.leagueId, this.userId, this.fixtureId, this.homeBet, this.awayBet, this.fixtureRound, this.fixtureTimestamp, @JsonKey(name: "\$id") this.id, @JsonKey(name: '\$sequence') this.sequence, @JsonKey(name: '\$createdAt') this.createdAt, @JsonKey(name: '\$updatedAt') this.updatedAt, @JsonKey(name: '\$permissions') final  List<String>? permissions, @JsonKey(name: '\$collectionId') this.collectionId, @JsonKey(name: '\$databaseId') this.databaseId}): _permissions = permissions;
+  const _FpBet({this.leagueId, this.userId, this.fixtureId, this.homeBet, this.awayBet, this.fixtureRound, this.fixtureTimestamp, @JsonKey(name: "\$id") this.id, @JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) this.sequence, @JsonKey(name: '\$createdAt') this.createdAt, @JsonKey(name: '\$updatedAt') this.updatedAt, @JsonKey(name: '\$permissions') final  List<String>? permissions, @JsonKey(name: '\$collectionId') this.collectionId, @JsonKey(name: '\$databaseId') this.databaseId}): _permissions = permissions;
   factory _FpBet.fromJson(Map<String, dynamic> json) => _$FpBetFromJson(json);
 
 @override final  int? leagueId;
@@ -233,7 +233,7 @@ class _FpBet implements FpBet {
 @override final  String? fixtureRound;
 @override final  int? fixtureTimestamp;
 @override@JsonKey(name: "\$id") final  String? id;
-@override@JsonKey(name: '\$sequence') final  int? sequence;
+@override@JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) final  int? sequence;
 @override@JsonKey(name: '\$createdAt') final  DateTime? createdAt;
 @override@JsonKey(name: '\$updatedAt') final  DateTime? updatedAt;
  final  List<String>? _permissions;
@@ -281,7 +281,7 @@ abstract mixin class _$FpBetCopyWith<$Res> implements $FpBetCopyWith<$Res> {
   factory _$FpBetCopyWith(_FpBet value, $Res Function(_FpBet) _then) = __$FpBetCopyWithImpl;
 @override @useResult
 $Res call({
- int? leagueId, String? userId, String? fixtureId, int? homeBet, int? awayBet, String? fixtureRound, int? fixtureTimestamp,@JsonKey(name: "\$id") String? id,@JsonKey(name: '\$sequence') int? sequence,@JsonKey(name: '\$createdAt') DateTime? createdAt,@JsonKey(name: '\$updatedAt') DateTime? updatedAt,@JsonKey(name: '\$permissions') List<String>? permissions,@JsonKey(name: '\$collectionId') String? collectionId,@JsonKey(name: '\$databaseId') String? databaseId
+ int? leagueId, String? userId, String? fixtureId, int? homeBet, int? awayBet, String? fixtureRound, int? fixtureTimestamp,@JsonKey(name: "\$id") String? id,@JsonKey(name: '\$sequence', fromJson: appwriteIntFromJson) int? sequence,@JsonKey(name: '\$createdAt') DateTime? createdAt,@JsonKey(name: '\$updatedAt') DateTime? updatedAt,@JsonKey(name: '\$permissions') List<String>? permissions,@JsonKey(name: '\$collectionId') String? collectionId,@JsonKey(name: '\$databaseId') String? databaseId
 });
 
 
