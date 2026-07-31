@@ -5,6 +5,7 @@ import 'dart:convert';
 import 'package:freezed_annotation/freezed_annotation.dart';
 
 import '../../entities/api_football_fixture/api_football_fixture.dart';
+import '../appwrite_json.dart';
 
 part 'fp_fixture.freezed.dart';
 part 'fp_fixture.g.dart';
@@ -132,7 +133,12 @@ abstract class FpFixture with _$FpFixture {
     @ApiFootballFixtureConverter() ApiFootballFixture? json,
     DateTime? jsonUpdatedAt,
     @JsonKey(name: '\$id') String? id,
-    @JsonKey(name: '\$sequence') String? sequence,
+    @JsonKey(
+      name: '\$sequence',
+      fromJson: appwriteIntFromJson,
+      includeToJson: false,
+    )
+    int? sequence,
     @JsonKey(name: '\$createdAt') DateTime? createdAt,
     @JsonKey(name: '\$updatedAt') DateTime? updatedAt,
     @JsonKey(name: '\$permissions') List<String>? permissions,

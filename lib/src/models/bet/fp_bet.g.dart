@@ -15,7 +15,7 @@ _FpBet _$FpBetFromJson(Map<String, dynamic> json) => _FpBet(
   fixtureRound: json['fixtureRound'] as String?,
   fixtureTimestamp: (json['fixtureTimestamp'] as num?)?.toInt(),
   id: json[r'$id'] as String?,
-  sequence: json[r'$sequence'] as String?,
+  sequence: appwriteIntFromJson(json[r'$sequence']),
   createdAt: json[r'$createdAt'] == null
       ? null
       : DateTime.parse(json[r'$createdAt'] as String),
@@ -38,7 +38,6 @@ Map<String, dynamic> _$FpBetToJson(_FpBet instance) => <String, dynamic>{
   'fixtureRound': instance.fixtureRound,
   'fixtureTimestamp': instance.fixtureTimestamp,
   r'$id': instance.id,
-  r'$sequence': instance.sequence,
   r'$createdAt': instance.createdAt?.toIso8601String(),
   r'$updatedAt': instance.updatedAt?.toIso8601String(),
   r'$permissions': instance.permissions,
