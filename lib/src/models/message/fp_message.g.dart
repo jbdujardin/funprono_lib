@@ -12,7 +12,7 @@ _FpMessage _$FpMessageFromJson(Map<String, dynamic> json) => _FpMessage(
   text: json['text'] as String?,
   readBy: (json['readBy'] as List<dynamic>?)?.map((e) => e as String).toList(),
   id: json[r'$id'] as String?,
-  sequence: json[r'$sequence'] as String?,
+  sequence: appwriteIntFromJson(json[r'$sequence']),
   createdAt: json[r'$createdAt'] == null
       ? null
       : DateTime.parse(json[r'$createdAt'] as String),
@@ -33,7 +33,6 @@ Map<String, dynamic> _$FpMessageToJson(_FpMessage instance) =>
       'text': instance.text,
       'readBy': instance.readBy,
       r'$id': instance.id,
-      r'$sequence': instance.sequence,
       r'$createdAt': instance.createdAt?.toIso8601String(),
       r'$updatedAt': instance.updatedAt?.toIso8601String(),
       r'$permissions': instance.permissions,

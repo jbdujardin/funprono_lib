@@ -2,6 +2,8 @@
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import '../appwrite_json.dart';
+
 part 'fp_standing.freezed.dart';
 part 'fp_standing.g.dart';
 
@@ -25,7 +27,12 @@ abstract class FpStanding with _$FpStanding {
     String? form,
     DateTime? update,
     @JsonKey(name: '\$id') String? dbId,
-    @JsonKey(name: '\$sequence') String? sequence,
+    @JsonKey(
+      name: '\$sequence',
+      fromJson: appwriteIntFromJson,
+      includeToJson: false,
+    )
+    int? sequence,
     @JsonKey(name: '\$createdAt') DateTime? createdAt,
     @JsonKey(name: '\$updatedAt') DateTime? updatedAt,
     @JsonKey(name: '\$permissions') List<String>? permissions,

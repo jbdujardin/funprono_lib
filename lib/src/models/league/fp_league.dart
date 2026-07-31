@@ -2,6 +2,8 @@
 
 import 'package:freezed_annotation/freezed_annotation.dart';
 
+import '../appwrite_json.dart';
+
 part 'fp_league.freezed.dart';
 part 'fp_league.g.dart';
 
@@ -29,7 +31,12 @@ abstract class FpLeague with _$FpLeague {
     DateTime? fixturesUpdatedAt,
     String? currentSeason,
     @JsonKey(name: '\$id') String? id,
-    @JsonKey(name: '\$sequence') String? sequence,
+    @JsonKey(
+      name: '\$sequence',
+      fromJson: appwriteIntFromJson,
+      includeToJson: false,
+    )
+    int? sequence,
     @JsonKey(name: '\$createdAt') DateTime? createdAt,
     @JsonKey(name: '\$updatedAt') DateTime? updatedAt,
     @JsonKey(name: '\$permissions') List<String>? permissions,

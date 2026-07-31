@@ -1,3 +1,21 @@
+## 7.4.2
+
+- **FIX**: `$sequence` compatible avec les apps store 2.3.6 **et** 2.4.0 (EIR-67).
+  - Contexte : depuis AppWrite 1.9.6 (EIR-60) l'attribut système `$sequence`
+    est renvoyé en **String**. En 7.4.1 le champ avait été typé `String?`,
+    ce qui répare 2.4.0 (compilée avec 7.4.1) mais **casse la 2.3.6** encore
+    en production (compilée avec 7.4.0 → `$sequence as num?`, crash sur String).
+    Les deux binaires déjà publiés ont des attentes de type incompatibles.
+  - `$sequence` est désormais **désérialisé de façon tolérante** (helper
+    partagé `appwriteIntFromJson` : `num` / chaîne numérique / `null`) sur les
+    5 modèles persistés (FpLeague, FpFixture, FpBet, FpStanding, FpMessage) —
+    les fonctions cloud lisent la DB 1.9.6 sans crash (reprend EIR-63)…
+  - …et **exclu des réponses API** via `@JsonKey(includeToJson: false)` : la
+    clé `$sequence` n'est plus émise, donc 2.3.6 (attend `int?`) comme 2.4.0
+    (attend `String?`) reçoivent `null` et ne crashent plus. `$sequence` est
+    un attribut système AppWrite jamais utilisé côté client (0 usage front/back).
+  - Bump 7.4.1 -> 7.4.2. Régénération build_runner.
+
 ## 7.3.0
 
 - **FEAT**: Infra partagée des fonctions cloud (EIR-9, B4).

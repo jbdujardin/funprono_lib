@@ -26,7 +26,7 @@ _FpStanding _$FpStandingFromJson(Map<String, dynamic> json) => _FpStanding(
       ? null
       : DateTime.parse(json['update'] as String),
   dbId: json[r'$id'] as String?,
-  sequence: json[r'$sequence'] as String?,
+  sequence: appwriteIntFromJson(json[r'$sequence']),
   createdAt: json[r'$createdAt'] == null
       ? null
       : DateTime.parse(json[r'$createdAt'] as String),
@@ -59,7 +59,6 @@ Map<String, dynamic> _$FpStandingToJson(_FpStanding instance) =>
       'form': instance.form,
       'update': instance.update?.toIso8601String(),
       r'$id': instance.dbId,
-      r'$sequence': instance.sequence,
       r'$createdAt': instance.createdAt?.toIso8601String(),
       r'$updatedAt': instance.updatedAt?.toIso8601String(),
       r'$permissions': instance.permissions,

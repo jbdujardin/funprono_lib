@@ -47,7 +47,7 @@ _FpFixture _$FpFixtureFromJson(Map<String, dynamic> json) => _FpFixture(
       ? null
       : DateTime.parse(json['jsonUpdatedAt'] as String),
   id: json[r'$id'] as String?,
-  sequence: json[r'$sequence'] as String?,
+  sequence: appwriteIntFromJson(json[r'$sequence']),
   createdAt: json[r'$createdAt'] == null
       ? null
       : DateTime.parse(json[r'$createdAt'] as String),
@@ -97,7 +97,6 @@ Map<String, dynamic> _$FpFixtureToJson(_FpFixture instance) =>
       'json': const ApiFootballFixtureConverter().toJson(instance.json),
       'jsonUpdatedAt': instance.jsonUpdatedAt?.toIso8601String(),
       r'$id': instance.id,
-      r'$sequence': instance.sequence,
       r'$createdAt': instance.createdAt?.toIso8601String(),
       r'$updatedAt': instance.updatedAt?.toIso8601String(),
       r'$permissions': instance.permissions,
